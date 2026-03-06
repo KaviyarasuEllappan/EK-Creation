@@ -1,0 +1,112 @@
+body{
+    margin:0;
+    font-family: Arial;
+    background: linear-gradient(160deg,#0e0e0e,#b82403);
+    color:white;
+    text-align:center;
+}
+
+.container{
+    padding:30px;
+}
+
+.profile{
+    width:150px;
+    height:150px;
+    border-radius:55%;
+    object-fit:cover;
+
+    border:5px solid rgb(12, 0, 0);
+    
+    
+}
+.insta-box{
+    display:flex;
+    flex-direction: column;
+    align-items:center;
+    justify-content:center;
+    text-decoration:none;
+    color:white;
+    padding:15px;
+    background: rgba(255,255,255,0.15);
+    border-radius: 12px;
+    transition:all 0.3s ease-out;
+    margin-bottom: 15px;
+}
+
+.insta-pic{
+    width:70px;
+    height:70px;
+    border-radius:50%;   /* Makes circle */
+    object-fit:cover;
+    margin-bottom:8px;
+}
+
+/* Two Side Layout */
+.social-section{
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    margin-top:30px;
+}
+
+.left, .right{
+    width:250px;
+}
+
+/* Buttons */
+.btn{
+    display:block;
+    background:rgba(255,255,255,0.15);
+    padding:12px;
+    margin:15px 0;
+    border-radius:15px;
+    text-decoration:none;
+    color:white;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:rgba(255,255,255,0.3);
+    transform:scale(1.05);
+}
+
+.contact{
+    margin-top:30px;
+    font-size:18px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+}
+.slogan{
+    Font-size:22px;
+    Color:#ffd700;
+    Margin-top:10px;
+    Font-weight:bold;
+    Height:30px;
+}
+/* Mobile */
+@media(max-width:700px){
+.social-section{
+    flex-direction:column;
+    align-items:center;
+}
+.links a{
+    border-radius: 12px;
+}
+.split-text{
+font-size:40px;
+font-weight:bold;
+
+background: linear-gradient(
+to bottom,
+black 50%,
+red 50%
+);
+
+background-clip: text;
+-webkit-background-clip: text;
+
+color: transparent;
+-webkit-text-fill-color: transparent;
+}
+}
